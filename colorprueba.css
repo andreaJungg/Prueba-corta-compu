@@ -1,0 +1,61 @@
+ header{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSouUj-CgOWDlSR2vOGx8cGSHZ54q3EgUagyA&s);
+    background-repeat: no-repeat;
+    background-size: 100px 50px;
+    background-position: left center;
+    padding-right:34px ;
+ }
+
+
+body{
+   background: url(https://9to5mac.com/wp-content/uploads/sites/6/2023/06/spotify-logo-2.jpg?quality=82&strip=all&w=1600);
+   background-repeat: no-repeat;
+   background-size: cover;
+   font-family: 'Times New Roman', Times, serif;
+  
+}
+
+footer{
+    color:rgb(42, 155, 70);
+    font-family: 'Times New Roman', Times, serif;
+   
+}
+.boton {
+  background-color: rgb(211, 211, 211);
+  transition: 0.3s;}
+
+.boton:hover {
+  background-color: skyblue;
+}
+
+.boton:focus {
+  outline: 3px solid darkblue; 
+  background-color: lightblue;
+}
+
+p::first-letter {
+  font-size: 3em;
+  font-weight: bold;
+  float: left;
+  margin-right: 8px;
+  color: rgb(163, 233, 172);
+}
+li::before {
+  content: "•";
+  color: rgb(171, 230, 179);
+  margin-right: 10px;
+}
+
+h2::after {
+  content: "**";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: rgb(115, 153, 236);
+  transition: width .3s;
+}
+
+p:hover::after {
+  width: 100%;
+}
+
